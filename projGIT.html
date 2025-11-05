@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Page simple</title>
+</head>
+<body>
+
+  <h2>Bonjour ??</h2>
+  <p>Entre ton nom :</p>
+
+  <input type="text" id="nom" placeholder="Ton nom">
+  <button onclick="direBonjour()">OK</button>
+
+  <p id="message"></p>
+
+  <script>
+    function direBonjour() {
+      let nom = document.getElementById("nom").value;
+
+      if (nom === "") {
+        document.getElementById("message").textContent = "S'il te plaît, entre ton nom !";
+      } else {
+        document.getElementById("message").textContent = "Bonjour " + nom + " ??";
+      }
+    }
+  </script>
+
+</body>
+</html>
+
